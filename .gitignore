@@ -48,3 +48,4 @@ __pycache__
 _config.py
 .streamlit/
 
+**/*.sql
